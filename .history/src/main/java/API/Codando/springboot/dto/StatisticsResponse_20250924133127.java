@@ -1,0 +1,21 @@
+package API.Codando.springboot.dto;
+
+import java.util.DoubleSummaryStatistics;
+
+public class StatisticsResponse {
+    private double sum;
+    private double avg;
+    private double max;
+    private double min;
+    private long count;
+
+    public StatisticsResponse(DoubleSummaryStatistics stats) {
+    this.count = stats.getCount();
+    this.sum = stats.getSum();
+    this.avg = stats.getAverage();
+    this.max = stats.getMax();
+    this.min = stats.getMin();
+    }    
+}
+
+
